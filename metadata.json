@@ -1,0 +1,10 @@
+{
+  "uuid": "hibernate-switch@psantoss26",
+  "name": "Hibernate Switch",
+  "description": "Adds Hibernate to the GNOME power-off menu, right after Suspend.",
+  "shell-version": [
+    "50"
+  ],
+  "version": 3,
+  "url": "https://github.com/Psantoss26/hibernate-switch"
+}
