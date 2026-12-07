@@ -28,3 +28,7 @@ gnome-extensions enable hibernate-switch@psantoss26
 ## Notes
 
 The extension finds the power-off submenu through GNOME Shell internals, so a GNOME update may require adapting that integration.
+
+## License
+
+[MIT](LICENSE)
